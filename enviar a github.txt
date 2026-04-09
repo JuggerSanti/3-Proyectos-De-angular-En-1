@@ -1,0 +1,10 @@
+enviar a git hub
+
+git add .
+
+luego:
+git commit -m "texto"                 
+
+luego: 
+git push 
+

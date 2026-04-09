@@ -1,0 +1,20 @@
+para iniciar el servidor de angular:
+ng serve -o
+
+para crear una unidad d produccion angular fue actualizado. asi que se usa esta sentencia:
+ng build --configuration production --aot
+
+primera aplicacion:
+https://lustrous-manatí-cb55b2.netlify.app
+
+generar modulo
+ng generate module nombre
+
+solucion a error
+private apiUrl: string = 'https://restcountries.com/v2';
+
+
+asi se inyecta un servicio
+private readonly reporteGeneralService: ReporteGeneralService,
+
+
